@@ -9,24 +9,26 @@ StockY, a StockX clone, is an online marketplace and clothing reseller, primaril
 * Some features need log-in users.
 
 ### 3. Product listings (2 days)
-* Show all products on the index page.
-* Direct to an item show page after clicking and show different sizes and prices. 
+* Show new products on the index page.
 
 ### 4. Product Details(1 day)
 * Able to show products details
 
-### 5. Buy Products (2 days)
+### 5. Add categories (1 day)
+* Users can list products by category
+
+### 6. Buy Products (2 days)
 * Able to add items into user's cart
 * Able to checkout
 
-### 6. Production README
+### 7. Production README
 
-### 7. Search for products (Bonus)
+### 8. Search for products (Bonus)
 * Allow everyone search products in the index page
 * Redirect to sneaker's show page
 
-### 8. Add categories (Bonus)
+### 9. Add categories (Bonus)
 * Users can list products by category
 
-### 9. Add Bid (Bonus)
+### 10. Add Bid (Bonus)
 * Users can bid on products
