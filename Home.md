@@ -1,3 +1,6 @@
 Welcome to the stockY wiki!
 
 # StockY Design Documents
+
+* [MVP List](https://github.com/elhoussine/stockY/wiki/MVP-list)
+* [Schema](https://github.com/elhoussine/stockY/wiki/Schema)
