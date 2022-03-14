@@ -69,10 +69,7 @@
     }
   },
   ui: {
-    filters: {
-      query: 'jordan',
-      loading: true/false
-    }
+    loading: true/false
   },
   errors: {
     signup: ["Invalid email"],
