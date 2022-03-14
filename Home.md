@@ -4,3 +4,4 @@ Welcome to the stockY wiki!
 
 * [MVP List](https://github.com/elhoussine/stockY/wiki/MVP-list)
 * [Schema](https://github.com/elhoussine/stockY/wiki/Schema)
+* [Sample State](https://github.com/elhoussine/stockY/wiki/Sample-State)
