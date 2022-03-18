@@ -18,13 +18,13 @@ StockY, a StockX clone, is an online marketplace and clothing reseller, primaril
 * Users/Sellers can add/list products by category
 * Users can see an index of products
 * Users can see a product detail page
-* Users can see products by category
+* Users can filter products by category
 
 ### 5. Cart (2 days)
-* Users can add a product to the cart
-* Users can remove a product from cart
-* Users can edit the quantity of each product their cart
-* Users can checkout cart
+* Users can add a product to their cart
+* Users can remove a product from their cart
+* Users can edit the quantity of each product
+* Users can checkout their cart
 
 ### 6. Search products (1 day)
 * Allow users to search products
