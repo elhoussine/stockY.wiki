@@ -14,7 +14,9 @@ StockY, a StockX clone, is an online marketplace and clothing reseller, primaril
 * Users can edit their profile information
 
 ### 4. Products (3 days)
-* Users/Sellers can add/list products
+* Users/Sellers can add/list their products
+* Users/Sellers can edit their products
+* Users/Sellers can delete their products
 * Users/Sellers can add/list products by category
 * Users can see an index of products
 * Users can see a product detail page
