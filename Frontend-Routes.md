@@ -2,17 +2,17 @@
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 * `/`
-  * Home Page
+  * `HomePage`
 * `/login`
-  * SessionForm
+  * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/users/:userId`
-  * ProfileComponent
-  * ProductIndex
+  * `ProfileComponent`
+  * `ProductIndex`
 * `/product/:id`
-  * ProductShow
+  * `ProductShow`
 * `/cart`
-  * CartComponent
-    * CartIndexPage
+  * `CartComponent`
+    * `CartIndexPage`
 * `/more`
