@@ -22,7 +22,7 @@
         price: 299.99,
         brand: "adidas",
         description: 'Yeezy Boost 350 V2 Earth description...',
-        releaseDate: 02 / 22 / 2020
+        releaseDate: 02/22/2020
       },
       2: {
         id: 2,
