@@ -13,7 +13,19 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_many products`
+* `has_many carts`
 
+## category
+| column Name  | data type   | details               |
+|--------------|-------------|-----------------------|
+| `id`         | integer     | not null, primary key |
+| `name`       | integer     | not null, foreign key |
+| `description`| string      | not null              |
+| `created_at` | datetime    | not null              |
+| `updated_at` | datetime    | not null              |
+
+* `has_many products`
 
 ## products
 | column name    | data type | details               |
@@ -31,15 +43,13 @@
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
-
-## category
-| column Name  | data type   | details               |
-|--------------|-------------|-----------------------|
-| `id`         | integer     | not null, primary key |
-| `name`       | integer     | not null, foreign key |
-| `description`| string      | not null              |
-| `created_at` | datetime    | not null              |
-| `updated_at` | datetime    | not null              |
+* index on `seller_id'
+* index on `category_id'
+* `seller_id` references `users`
+* `category_id` references `category`
+* `belongs_to category`
+* `belongs_to user`
+* `has_many cart_items`
 
 
 ## cart
@@ -52,6 +62,12 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+* index on `user_id'
+* `user_id` references `users`
+* `belongs_to user`
+* `has_many cart_items`
+
+
 
 ## cart_items
 | column name   | data type | details                   |
@@ -63,3 +79,10 @@
 | `cart_id`     | integer   | not null, foreign key     |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
+
+* index on `product_id'
+* index on `cart_id'
+* `product_id` references `products`
+* `cart_id` references `cart`
+* `belongs_to cart`
+* `belongs_to product`
