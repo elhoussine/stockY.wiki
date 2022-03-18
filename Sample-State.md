@@ -22,7 +22,9 @@
         price: 299.99,
         brand: "adidas",
         description: 'Yeezy Boost 350 V2 Earth description...',
-        releaseDate: 02/22/2020
+        releaseDate: 02/22/2020,
+        sellerId: 2,
+        categoryId: 1
       },
       2: {
         id: 2,
@@ -32,7 +34,9 @@
         price: 199.49,
         brand: "nike",
         description: "Jordan Brand brings back a monument of Jordan hype...",
-        releaseDate: 12/14/2019
+        releaseDate: 12/14/2019,
+        sellerId: 2,
+        categoryId: 1
       },
       3: {
         id: 3,
@@ -43,6 +47,18 @@
         brand: "nike",
         description: "SB Dunk Low Raygun Tie-Dye Black description...",
         releaseDate: 12/28/2019
+      }
+    },
+    category: {
+      1: {
+        id: 1,
+        name: 'Sneakers',
+        description: 'Sneakers description...'
+      },
+      2: {
+        id: 2,
+        name: 'Accessories',
+        description: 'Accessories description...'
       }
     },
     cart: {
@@ -59,7 +75,7 @@
         status: true,
         amount: 500.00,
         productId: 2,
-        userId: 2,
+        userId: 1,
         quantity: 2
       }
     },
