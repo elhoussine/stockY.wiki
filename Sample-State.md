@@ -1,6 +1,6 @@
-``` JS diff
+``` diff
 {
- -entities: {
+- entities: {
     users: {
       1: {
         id: 1,
