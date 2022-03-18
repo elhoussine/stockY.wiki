@@ -13,6 +13,18 @@
         name: 'User 2'
       }
     },
+    category: {
+      1: {
+        id: 1,
+        name: 'Sneakers',
+        description: 'Sneakers description...'
+      },
+      2: {
+        id: 2,
+        name: 'Accessories',
+        description: 'Accessories description...'
+      }
+    },
     products: {
       1: {
         id: 1,
@@ -47,18 +59,6 @@
         brand: "nike",
         description: "SB Dunk Low Raygun Tie-Dye Black description...",
         releaseDate: 12/28/2019
-      }
-    },
-    category: {
-      1: {
-        id: 1,
-        name: 'Sneakers',
-        description: 'Sneakers description...'
-      },
-      2: {
-        id: 2,
-        name: 'Accessories',
-        description: 'Accessories description...'
       }
     },
     cart: {
