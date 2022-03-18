@@ -43,8 +43,8 @@
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
-* index on `seller_id'
-* index on `category_id'
+* index on `seller_id`
+* index on `category_id`
 * `seller_id` references `users`
 * `category_id` references `category`
 * `belongs_to category`
@@ -62,7 +62,7 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-* index on `user_id'
+* index on `user_id`
 * `user_id` references `users`
 * `belongs_to user`
 * `has_many cart_items`
@@ -80,8 +80,8 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-* index on `product_id'
-* index on `cart_id'
+* index on `product_id`
+* index on `cart_id`
 * `product_id` references `products`
 * `cart_id` references `cart`
 * `belongs_to cart`
