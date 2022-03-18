@@ -1,6 +1,6 @@
-``` diff
+``` JS
 {
-- entities: {
+ #f03c15 entities: {
     users: {
       1: {
         id: 1,
