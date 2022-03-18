@@ -1,6 +1,7 @@
 ``` js
 {
- entities: {
+  entities: {
+
     users: {
       1: {
         id: 1,
@@ -13,6 +14,7 @@
         name: 'User 2'
       }
     },
+
     category: {
       1: {
         id: 1,
@@ -25,6 +27,7 @@
         description: 'Accessories description...'
       }
     },
+
     products: {
       1: {
         id: 1,
@@ -61,6 +64,7 @@
         releaseDate: 12/28/2019
       }
     },
+
     cart: {
       1: {
         id: 1,
@@ -79,6 +83,7 @@
         quantity: 2
       }
     },
+
     cartItems: {
       1: {
         id: 1,
@@ -96,14 +101,17 @@
       }
     }
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     signup: ["Invalid email"],
     login: ["Incorrect email and/or password! Please try again."],
     productForm: ["Please fill all required fields!"]
   },
+
   session: {
     userId: 1
   }
