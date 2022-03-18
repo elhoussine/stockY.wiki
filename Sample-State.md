@@ -4,8 +4,13 @@
     users: {
       1: {
          id: 1,
-         email: 'test@email.com',
-         name: 'Test Test'
+         email: 'user1@email.com',
+         name: 'User 1'
+      },
+      2: {
+         id: 2,
+         email: 'user2@email.com',
+         name: 'User 2'
       }
     },
     products: {
@@ -26,7 +31,7 @@
           color: "BLACK/WHITE-VARSITY RED",
           price: 199.49,
           brand: "nike",
-          description: "Jordan Brand brings back a monument of Jordan hype with the Air Jordan 11 Retro Playoffs Bred.",
+          description: "Jordan Brand brings back a monument of Jordan hype...",
           releaseDate: 12/14/2019,      
       },
       3: {
@@ -44,7 +49,7 @@
       1: { 
         id: 1,
         status: false,
-        amount: 200.00,
+        amount: 898.99,
         productId: 1,
         userId: 1,
         quantity: 1
@@ -54,7 +59,7 @@
         status: true,
         amount: 500.00,
         productId: 2,
-        userId: 1,
+        userId: 2,
         quantity: 2
       }
     },
@@ -63,15 +68,15 @@
         id: 1,
         productId: 3,
         quantity: 1,
-        total: 200.00,
+        total: 149.00,
         cartId: 1
       },
       2: { 
         id: 2,
         productId: 1,
         quantity: 3,
-        total: 500.00,
-        cartId: 1
+        total: 898.99,
+        cartId: 2
       }
     }
   },
