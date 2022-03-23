@@ -20,8 +20,8 @@
 | column Name  | data type   | details               |
 |--------------|-------------|-----------------------|
 | `id`         | integer     | not null, primary key |
-| `name`       | integer     | not null, foreign key |
-| `description`| string      | not null              |
+| `name`       | string      | not null, unique.     |
+| `description`| text        |                       |
 | `created_at` | datetime    | not null              |
 | `updated_at` | datetime    | not null              |
 
@@ -31,12 +31,13 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
-| `name`         | string    | not null, unique      |
-| `style`        | string    | not null, unique      |
+| `name`         | string    | not null              |
+| `style`        | string    |                       |
 | `color`        | string    | not null              |
 | `price`        | float     | not null              |
 | `brand`        | string    | not null              |
-| `description`  | string    |                       |
+| `image`        | string    | not null              |
+| `description`  | text      |                       |
 | `release_date` | date      | not null              |
 | `seller_id`    | integer   | not null              |
 | `category_id`  | integer   | not null              |
