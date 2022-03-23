@@ -20,7 +20,7 @@
 | column Name  | data type   | details               |
 |--------------|-------------|-----------------------|
 | `id`         | integer     | not null, primary key |
-| `name`       | string      | not null, unique.     |
+| `name`       | string      | not null, unique      |
 | `description`| text        |                       |
 | `created_at` | datetime    | not null              |
 | `updated_at` | datetime    | not null              |
